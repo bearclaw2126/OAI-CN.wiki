@@ -6,8 +6,8 @@ These are a set of protocols of how it handles incoming packets from the Mobile 
 ![](https://5g.systemsapproach.org/_images/Slide110.png)
 The above picture describes the services utilized by the pipeline as a protocol stack.
 
-. Radio Resource Control (RRC) This serves to configure the policy aspects of the pipeline.
-. Packet Data Convergence Protocol(PDCP) Compression and decompression of IP headers, ciphering and deciphering.
-. Radio Link Control (RLC) Does segmentation and reassembly of packets as well a point of error correction using automatic repeat request. 
-. Media Access Control (MAC) Handles buffering, multiplexing, demultiplexing segments also handles what segments are sent and when
-. Physical (PHY) Handles coding and modulation 
+1. Radio Resource Control (RRC) This serves to configure the policy aspects of the pipeline.
+2. Packet Data Convergence Protocol(PDCP) Compression and decompression of IP headers, ciphering and deciphering.
+3. Radio Link Control (RLC) Does segmentation and reassembly of packets as well a point of error correction using automatic repeat request. 
+4. Media Access Control (MAC) Handles buffering, multiplexing, demultiplexing segments also handles what segments are sent and when
+5. Physical (PHY) Handles coding and modulation 
