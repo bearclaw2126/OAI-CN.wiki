@@ -11,3 +11,4 @@ The above picture describes the services utilized by the pipeline as a protocol 
 3. Radio Link Control (RLC) Does segmentation and reassembly of packets as well a point of error correction using automatic repeat request. 
 4. Media Access Control (MAC) Handles buffering, multiplexing, demultiplexing segments also handles what segments are sent and when
 5. Physical (PHY) Handles coding and modulation 
+
