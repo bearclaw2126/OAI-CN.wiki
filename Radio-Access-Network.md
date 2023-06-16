@@ -9,5 +9,5 @@ The above picture describes the services utilized by the pipeline as a protocol 
 . Radio Resource Control (RRC) This serves to configure the policy aspects of the pipeline.
 . Packet Data Convergence Protocol(PDCP) Compression and decompression of IP headers, ciphering and deciphering.
 . Radio Link Control (RLC) Does segmentation and reassembly of packets as well a point of error correction using automatic repeat request. 
-. Media Access Control (MAC) Handles buffering, multiplexing, demultiplexing segments also handles what segments are sent and when.
+. Media Access Control (MAC) Handles buffering, multiplexing, demultiplexing segments also handles what segments are sent and when
 . Physical (PHY) Handles coding and modulation 
