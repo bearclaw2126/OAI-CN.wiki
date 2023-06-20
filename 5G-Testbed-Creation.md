@@ -9,5 +9,11 @@ The 5G architecture will consist of three main systems. The Core Network (CN), t
 * The CN will serve as the central backbone of the 5G network mainly handling all management and access related functions.
 * gNB is the "transmission tower" within the network it serves as the radio communications to the UE, and Radio Resource Management (RRM).
 * The UE is the receiver of the network and can be anything with 5G capabilities i.e., a phone, sdr. 
-[Stand -Alone network - means that no 4G systems in place as well as having cloud native network functions compared to dedicated appliances]
-Creating a Stand-alone network (SA) means that the 5G network functions will be cloud-native, the CN serves as the management while a single gNB is built to transmit and receive data from a UE or a group of UEs. 
+
+Creating a Stand-alone network (SA) means that the 5G network functions will be cloud-native, the CN serves as the management while a single gNB is built to transmit and receive data from a UE or a group of UEs. The goal is to have a CN and a gNB that is capable of testing and accepting a wide range of UEs.
+##Hardware 
+For this project, the focus will be using a series of SDRs from Ettus to create the network.
+* The gNB will consist of a X410 SDR which is capable of up to 7Ghz center frequency 
+*For the UEs a series of B210s SDR will be used to test the network
+
+##
