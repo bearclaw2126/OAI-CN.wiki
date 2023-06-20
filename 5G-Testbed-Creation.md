@@ -11,6 +11,8 @@ The 5G architecture will consist of three main systems. The Core Network (CN), t
 * The UE is the receiver of the network and can be anything with 5G capabilities i.e., a phone, sdr. 
 
 Creating a Stand-alone network (SA) means that the 5G network functions will be cloud-native, the CN serves as the management while a single gNB is built to transmit and receive data from a UE or a group of UEs. The goal is to have a CN and a gNB that is capable of testing and accepting a wide range of UEs. 
+Ettus utilized three different pcs all connected by ethernet to represent each of the three components, the major difference in this project is the utilization of only two PCs with the one as the CN and gNB, while the second serves as a UE with a SDR in soft-modem configuration 
+
 Below the following sections will explain implantation as well as document the creation of the network.
 ## Hardware 
 For this project, the focus will be using a series of SDRs from Ettus to create the network.
@@ -19,5 +21,5 @@ For this project, the focus will be using a series of SDRs from Ettus to create 
 ## Core Network
 Since the CN is the heart of the architecture the first step is to design a CN that is capable of doing a simple deployment. 
 OAI contains multiple versions for 5G-Core software that is able to be implemented. The focus for this project is the basic-deployment-vpp system due to allowing quick tests using gNB sim. 
-
-The CN in reality is a just a series of Docker containers managed by an SQL server 
+\todo add picture
+The CN in reality is a just a series of Docker containers managed by an SQL server which is connected to. 
