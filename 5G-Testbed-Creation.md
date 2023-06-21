@@ -20,6 +20,6 @@ For this project, the focus will be using a series of SDRs from Ettus to create 
 * For the UEs a series of B210s SDR will be used to test the network
 ## Core Network
 Since the CN is the heart of the architecture the first step is to design a CN that is capable of doing a simple deployment. 
-OAI contains multiple versions for 5G-Core software that is able to be implemented. The focus for this project is the basic-deployment-vpp system due to allowing quick tests using gNB sim. 
-\todo add picture
-The CN in reality is a just a series of Docker containers managed by an SQL server which is connected to. 
+OAI contains multiple versions for 5G-Core software that is able to be implemented. The focus for this project is the basic-deployment-vpp system due to allowing quick tests using gNB sim and future application development. 
+![](https://gitlab.eurecom.fr/oai/cn5g/oai-cn5g-nrf/-/wikis/images/all_roadmap_v2_global.png)
+The CN is made of multiple functions of which are covered more indepth at
