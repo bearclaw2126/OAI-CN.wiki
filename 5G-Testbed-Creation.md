@@ -22,4 +22,15 @@ For this project, the focus will be using a series of SDRs from Ettus to create 
 Since the CN is the heart of the architecture the first step is to design a CN that is capable of doing a simple deployment. 
 OAI contains multiple versions for 5G-Core software that is able to be implemented. The focus for this project is the basic-deployment-vpp system due to allowing quick tests using gNB sim and future application development. 
 ![](https://gitlab.eurecom.fr/oai/cn5g/oai-cn5g-nrf/-/wikis/images/all_roadmap_v2_global.png)
-The CN is made of multiple functions of which are covered more indepth at this portion of the wiki [components](https://github.com/bearclaw2126/OAI-CN/wiki/Components)
+The CN is made of multiple functions of which are covered more in-depth at this portion of the wiki [components](https://github.com/bearclaw2126/OAI-CN/wiki/Components)
+
+### CN setup 
+Prototyping the initial CN is based on using a prebuilt image from OAI and modifying the configuration files to suit our equipment and functions.
+The focused will be on utilizing Docker a program designed around containers which allow the ability to create isolated environments inside a host machine this allows an ease of use to deploy different programs within a single host without interfering with each other. 
+Docker images will be built and hosted at this repository for ease of deployment on any PC running Ubuntu. Docker containers will be prebuilt using a docker-compose file which deploys with all the necessary containers. 
+
+The host machine will host the CN network as well as the gNB, the two will be separated using either a virtual machine or a docker container running a simplified Linux Operating System. This allows to reduce the use of three PCs down to two and since the B210 contains a OS itself future updates will involve stand-alone UEs without soft-modem methods.
+
+## gNB 
+The gNB for this case is a X410 sdr, by 3GPP standards the gNB will handle all communications with the UE as well as Radio Resource Management. Due to the resources required to handle the gNB processing the X410 must be configured in a soft modem configuration. Initial plans for the X410 are to use a wired connection with the B210 in a series of attenuators to process the signal across the wire, this simplified model allows to eliminate over the air issues until the system is built properly. Once done a later implementation will involve the use of wireless transmission as the final goal.
+
